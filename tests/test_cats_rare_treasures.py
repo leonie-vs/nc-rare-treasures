@@ -39,4 +39,5 @@ class TestTreasures:
             assert isinstance(treasure["age"],int)
             assert isinstance(treasure["cost_at_auction"],float)
             assert isinstance(treasure["shop_name"],str)
+        assert treasures[0]["age"] <= treasures[1]["age"] <= treasures[2]["age"]
      
